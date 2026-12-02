@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Rajdhani', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    user-select: none;
+    -webkit-user-select: none;
+    overflow: hidden;
+  }
+}
+
+.font-chakra {
+  font-family: 'Chakra Petch', sans-serif;
+}
+
+.font-tactical {
+  font-family: 'Rajdhani', sans-serif;
+}
+
+.font-code {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Tactical HUD scanlines and effects */
+.tactical-grid {
+  background-size: 24px 24px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+}
+
+/* Hitmarker fade animation */
+@keyframes hitmarker-anim {
+  0% { transform: scale(1.4); opacity: 1; }
+  100% { transform: scale(0.9); opacity: 0; }
+}
+
+.animate-hitmarker {
+  animation: hitmarker-anim 0.22s cubic-bezier(0.1, 0.9, 0.2, 1) forwards;
+}
+
+/* Kill feed item fade out */
+@keyframes killfeed-anim {
+  0% { opacity: 0; transform: translateX(20px); }
+  10% { opacity: 1; transform: translateX(0); }
+  80% { opacity: 1; transform: translateX(0); }
+  100% { opacity: 0; transform: translateY(-8px); }
+}
+
+.animate-killfeed {
+  animation: killfeed-anim 3.5s ease forwards;
+}
+
+/* Blood vignette overlay */
+.vignette-damage {
+  box-shadow: inset 0 0 100px 30px rgba(220, 20, 20, 0.55);
+}
+
+/* Night vision / Flashlight subtle grain */
+.grain-overlay {
+  background-image: radial-gradient(circle, transparent 60%, rgba(0,0,0,0.4) 100%);
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Outbreak: Dead Zone - Tactical 3D FPS Zombie Survival",
+  "description": "A high-octane 3D zombie survival shooter featuring realistic ballistics, deep gunsmith weapon customization, responsive modern FPS controls, and open-world tactical exploration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
